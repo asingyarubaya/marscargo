@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M.A.R Cargo Services | Global sourcing, Uganda delivery</title>
+<meta name="description" content="Sea freight, air freight, road transport, customs clearance and door-to-door delivery from Kenya, Dubai, Turkey and China to Uganda.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%230a1a3f'/><text x='50' y='66' font-size='46' font-weight='700' text-anchor='middle' fill='%23f2b705' font-family='Arial'>MAR</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a1a3f; --navy2:#10275c; --gold:#f2b705; --paper:#f3f4f7; --ink:#0d1630;
+  --muted:#5a6580; --line:#d3d8e3;
+  --display:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+  --body:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;letter-spacing:.01em}
+h2{font-size:clamp(2.2rem,5vw,3.3rem);margin-bottom:12px}
+p{max-width:62ch}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font:600 1rem var(--body);padding:13px 24px;border:0;border-radius:3px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ffc928}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px var(--gold)}
+.btn.alt:hover{background:rgba(242,183,5,.15)}
+
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;border-bottom:3px solid var(--gold)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--display);font-size:1.6rem;font-weight:700;text-decoration:none;letter-spacing:.03em}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:22px;align-items:center;font-size:.95rem}
+nav a{text-decoration:none}
+nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
+nav .btn{padding:9px 16px}
+@media(max-width:720px){nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy) 55%,var(--navy2));color:#fff;padding:80px 0 90px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-40px;width:200px;height:140%;background:var(--gold);transform:skewX(-24deg);opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(3rem,8vw,6rem);max-width:11ch;margin-bottom:18px}
+.hero p.lead{font-size:1.2rem;max-width:44ch;margin-bottom:32px;color:#d6ddf0}
+.picker{background:#fff;color:var(--ink);border-radius:4px;padding:20px;max-width:680px;border-top:5px solid var(--gold)}
+.picker h2{font-size:1.5rem;margin-bottom:10px}
+.origins{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.origins button{font:600 1rem var(--body);padding:10px 18px;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:3px;cursor:pointer}
+.origins button[aria-pressed="true"]{background:var(--navy);color:#fff}
+#route{font-size:1.05rem;margin-bottom:6px}
+#route b{font-family:var(--display);font-size:1.6rem;display:block;line-height:1.1}
+#modes{margin:8px 0 16px;padding-left:20px;color:var(--muted)}
+.picker .btn{background:var(--navy);color:#fff}
+.picker .btn:hover{background:#000}
+
+section{padding:80px 0}
+.intro{color:var(--muted);margin-bottom:36px}
+.services{border-top:2px solid var(--navy)}
+.svc{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:10px 40px;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:1.9rem}
+.svc p{color:var(--muted)}
+@media(max-width:640px){.svc{grid-template-columns:1fr}}
+
+.process{background:var(--navy);color:#fff}
+.process .intro{color:#b9c4e0}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
+.steps li{counter-increment:s;padding:18px 18px 0 0;border-top:4px solid var(--gold);position:relative}
+.steps li::before{content:counter(s);font-family:var(--display);font-size:2.6rem;color:var(--gold);display:block;line-height:1}
+.steps b{display:block;font-family:var(--display);font-size:1.4rem;margin:4px 0}
+.steps span{color:#b9c4e0;font-size:.95rem;display:block}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+.why .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--navy)}
+.why .grid div{padding:22px 18px 0 0}
+.why b{font-family:var(--display);font-size:2rem;display:block;color:var(--navy);line-height:1.1}
+.why span{color:var(--muted);font-size:.95rem}
+@media(max-width:720px){.why .grid{grid-template-columns:1fr 1fr;gap:16px}}
+
+.contact{background:#e1e5ee}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+form{display:grid;gap:14px;margin-top:20px}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:5px}
+input,select,textarea{width:100%;font:400 1rem var(--body);padding:11px 12px;border:2px solid var(--navy);border-radius:3px;background:#fff}
+textarea{min-height:100px;resize:vertical}
+.lines a{display:block;font-family:var(--display);font-size:1.9rem;font-weight:700;text-decoration:none;padding:8px 0;border-bottom:1px solid var(--line)}
+.lines a small{display:block;font:500 .85rem var(--body);color:var(--muted)}
+.lines a:hover{color:var(--navy);text-decoration:underline}
+
+footer{background:var(--navy);color:#b9c4e0;padding:30px 0;border-top:3px solid var(--gold);text-align:center;font-size:.95rem}
+footer strong{color:var(--gold);letter-spacing:.08em}
+
+.flag{width:28px;height:19px;vertical-align:-4px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.25);flex:none}
+.flag.lg{width:42px;height:28px;vertical-align:-8px;margin:0 6px}
+.origins button{display:inline-flex;align-items:center;gap:8px}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 10px,transparent 10px 30px)}
+.band{height:14px;background:repeating-linear-gradient(-45deg,var(--gold) 0 14px,var(--navy) 14px 28px)}
+.svc h3{display:flex;align-items:center}
+.ic{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;margin-right:14px;flex:none}
+.ic svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ic.sea{background:#d7ebff;color:#0b5cad}.ic.road{background:#d5f4e4;color:#117a4a}.ic.air{background:#fdf0bd;color:#8a6500}.ic.doc{background:#ffe1d6;color:#b0391a}.ic.box{background:#e4dcfa;color:#5a37b5}
+.routemap{background:#fff}
+.chartbox{background:var(--navy);border-top:5px solid var(--gold);border-radius:6px;padding:24px;position:relative;overflow:hidden}
+.chartbox::before{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;border:30px solid rgba(242,183,5,.12)}
+.chartbox svg{display:block;width:100%;height:auto;position:relative}
+.rt{cursor:pointer}
+.rt path{fill:none;stroke-linecap:round;opacity:.4;transition:opacity .2s}
+.rt path.sea{stroke:#3aa0ff;stroke-width:5}.rt path.road{stroke:#3ecf8e;stroke-width:5}
+.rt path.air{stroke:var(--gold);stroke-width:3;stroke-dasharray:10 8}
+.rt.on path{opacity:1}.rt.on path.sea,.rt.on path.road{stroke-width:7}
+.rt text{fill:#fff;font-family:var(--display);font-weight:700;font-size:30px}
+.rt text.sub{font:500 19px var(--body);fill:#b9c4e0}
+.rt:not(.on) text,.rt:not(.on) use{opacity:.65}
+@keyframes dash{to{stroke-dashoffset:-36}}
+.rt.on path.air{animation:dash 1.6s linear infinite}
+@media(prefers-reduced-motion:reduce){.rt.on path.air{animation:none}}
+.legend{list-style:none;padding:0;display:flex;gap:22px;flex-wrap:wrap;margin-top:14px;color:#d6ddf0;font-size:.95rem;position:relative}
+.legend i{display:inline-block;width:28px;height:5px;border-radius:3px;margin-right:8px;vertical-align:middle}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="f-ke" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6" fill="#000"/><rect y="7" width="30" height="6" fill="#bb0000"/><rect y="14" width="30" height="6" fill="#007a3d"/><ellipse cx="15" cy="10" rx="3" ry="5.2" fill="#bb0000" stroke="#fff" stroke-width=".7"/><circle cx="15" cy="10" r="1" fill="#fff"/></symbol>
+<symbol id="f-ae" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.67" fill="#00732f"/><rect y="13.33" width="30" height="6.67" fill="#000"/><rect width="8" height="20" fill="#f00"/></symbol>
+<symbol id="f-tr" viewBox="0 0 30 20"><rect width="30" height="20" fill="#e30a17"/><circle cx="11" cy="10" r="5" fill="#fff"/><circle cx="12.5" cy="10" r="4" fill="#e30a17"/><polygon fill="#fff" transform="translate(17.2 10) scale(.5)" points="0,-3.2 0.75,-1.04 3.04,-0.99 1.22,0.4 1.88,2.59 0,1.28 -1.88,2.59 -1.22,0.4 -3.04,-0.99 -0.75,-1.04"/></symbol>
+<symbol id="f-cn" viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><g fill="#ffde00"><polygon transform="translate(5 5.5)" points="0,-3.2 0.75,-1.04 3.04,-0.99 1.22,0.4 1.88,2.59 0,1.28 -1.88,2.59 -1.22,0.4 -3.04,-0.99 -0.75,-1.04"/><polygon transform="translate(10 2) scale(.3)" points="0,-3.2 0.75,-1.04 3.04,-0.99 1.22,0.4 1.88,2.59 0,1.28 -1.88,2.59 -1.22,0.4 -3.04,-0.99 -0.75,-1.04"/><polygon transform="translate(12 4) scale(.3)" points="0,-3.2 0.75,-1.04 3.04,-0.99 1.22,0.4 1.88,2.59 0,1.28 -1.88,2.59 -1.22,0.4 -3.04,-0.99 -0.75,-1.04"/><polygon transform="translate(12 7) scale(.3)" points="0,-3.2 0.75,-1.04 3.04,-0.99 1.22,0.4 1.88,2.59 0,1.28 -1.88,2.59 -1.22,0.4 -3.04,-0.99 -0.75,-1.04"/><polygon transform="translate(10 9) scale(.3)" points="0,-3.2 0.75,-1.04 3.04,-0.99 1.22,0.4 1.88,2.59 0,1.28 -1.88,2.59 -1.22,0.4 -3.04,-0.99 -0.75,-1.04"/></g></symbol>
+<symbol id="f-ug" viewBox="0 0 30 20"><rect width="30" height="20" fill="#000"/><rect y="3.33" width="30" height="3.34" fill="#fcdc04"/><rect y="6.67" width="30" height="3.33" fill="#d90000"/><rect y="10" width="30" height="3.33" fill="#000"/><rect y="13.33" width="30" height="3.34" fill="#fcdc04"/><rect y="16.67" width="30" height="3.33" fill="#d90000"/><circle cx="15" cy="10" r="4" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#444"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">M.A.R <span>Cargo Services</span></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#routes">Routes</a>
+      <a href="#process">How it works</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="https://wa.me/256787125896" target="_blank" rel="noopener">WhatsApp us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>Global sourcing. Uganda delivery.</h1>
+    <p class="lead">Your trusted partner in international trade and logistics. We bring goods from Kenya, Dubai, Turkey and China to your door in Uganda.</p>
+    <div class="picker">
+      <h2>Where are your goods coming from?</h2>
+      <div class="origins" id="origins" role="group" aria-label="Choose origin"></div>
+      <p id="route"></p>
+      <ul id="modes"></ul>
+      <a class="btn" id="quoteLink" href="#" target="_blank" rel="noopener">Ask for a quote on WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<div class="band" aria-hidden="true"></div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Everything between the supplier and your door</h2>
+    <p class="intro">One team handles the shipping, the paperwork and the delivery.</p>
+    <div class="services">
+      <div class="svc"><h3><i class="ic sea"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l2 3h14l2-3H3zM6 17v-6h12v6M10 11V7h4v4"/></svg></i>Sea freight</h3><p>Container and part-load shipping from China, Dubai and Turkey, with inland delivery to Uganda.</p></div>
+      <div class="svc"><h3><i class="ic road"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></i>Road transport</h3><p>Trucking from Kenya and from the port of Mombasa into Uganda.</p></div>
+      <div class="svc"><h3><i class="ic air"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></i>Air freight</h3><p>Fast shipping for urgent, high-value or lightweight goods.</p></div>
+      <div class="svc"><h3><i class="ic doc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 13l2 2 4-4"/></svg></i>Customs clearance</h3><p>We prepare the documents and clear your goods so they do not wait at the border or port.</p></div>
+      <div class="svc"><h3><i class="ic box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg></i>Door-to-door delivery</h3><p>Your cargo arrives at your shop, warehouse or home. You do not collect it from a depot.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="routemap" id="routes">
+  <div class="wrap">
+    <h2>Routes into Uganda</h2>
+    <p class="intro">Tap a country to see how its goods travel.</p>
+    <div class="chartbox">
+      <div id="chart"></div>
+      <ul class="legend"><li><i style="background:#3aa0ff"></i>Sea freight</li><li><i style="background:#3ecf8e"></i>Road transport</li><li><i style="background:#f2b705"></i>Air freight</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="intro">From first message to delivery, in five steps.</p>
+    <ol class="steps">
+      <li><b>Tell us</b><span>Send what you want to buy or ship, and from where.</span></li>
+      <li><b>Get a quote</b><span>We give you a price for shipping and clearance.</span></li>
+      <li><b>We collect</b><span>Goods are picked up or sourced and consolidated.</span></li>
+      <li><b>We ship and clear</b><span>By sea, road or air, with customs handled.</span></li>
+      <li><b>You receive</b><span>Delivery to your door in Uganda.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2>Fast, safe, reliable, worldwide</h2>
+    <div class="grid">
+      <div><b>Four origins</b><span>Kenya, Dubai, Turkey and China</span></div>
+      <div><b>Three modes</b><span>Sea, road and air</span></div>
+      <div><b>Clearance included</b><span>Our team handles customs</span></div>
+      <div><b>One contact</b><span>Call or WhatsApp us directly</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Request a quote</h2>
+      <p>Fill this in and it opens WhatsApp with your message ready to send.</p>
+      <form id="qf">
+        <div><label for="n">Your name</label><input id="n" required></div>
+        <div><label for="o">Shipping from</label>
+          <select id="o"><option>China</option><option>Dubai</option><option>Turkey</option><option>Kenya</option></select></div>
+        <div><label for="d">What are you shipping?</label><textarea id="d" required placeholder="Items, quantity, approximate weight, and when you need them"></textarea></div>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+    <div class="lines">
+      <h2>Talk to us</h2>
+      <a href="tel:+256731978540">0731 978 540<small>Call</small></a>
+      <a href="https://wa.me/256787125896" target="_blank" rel="noopener">0787 125 896<small>WhatsApp</small></a>
+      <a href="mailto:asingyamusa221@gmail.com" style="font-size:1.35rem;word-break:break-all">asingyamusa221@gmail.com<small>Email</small></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="band" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <strong>FAST &nbsp; SAFE &nbsp; RELIABLE &nbsp; WORLDWIDE</strong><br>
+    M.A.R Cargo Services, Uganda
+  </div>
+</footer>
+
+<script>
+var WA="256787125896";
+var ORIGINS={
+  "China":["Sea freight (container or part load)","Air freight","Customs clearance and delivery to your door"],
+  "Dubai":["Sea freight","Air freight","Customs clearance and delivery to your door"],
+  "Turkey":["Sea freight","Air freight","Customs clearance and delivery to your door"],
+  "Kenya":["Road transport","Air freight","Customs clearance and delivery to your door"]
+};
+var FL={China:"cn",Dubai:"ae",Turkey:"tr",Kenya:"ke"};
+function flag(c,cls){return '<svg class="'+(cls||'flag')+'" viewBox="0 0 30 20" aria-hidden="true"><use href="#f-'+c+'"/></svg>';}
+var RT=[{k:"China",y:60,m:["sea","air"]},{k:"Turkey",y:160,m:["sea","air"]},{k:"Dubai",y:260,m:["sea","air"]},{k:"Kenya",y:360,m:["road","air"]}];
+var LBL={sea:"Sea",air:"Air",road:"Road"};
+function buildChart(){
+  var h='<svg viewBox="0 0 900 420" role="img" aria-label="Routes from China, Turkey, Dubai and Kenya into Uganda">';
+  RT.forEach(function(r){
+    h+='<g class="rt" data-o="'+r.k+'" tabindex="0" role="button" aria-label="Show '+r.k+' route"><rect x="10" y="'+(r.y-32)+'" width="240" height="64" fill="transparent"/>';
+    r.m.forEach(function(m,i){
+      var ey=198+i*24, cy=m==="air"?r.y+(r.y<210?-35:35):r.y;
+      h+='<path class="'+m+'" d="M235,'+r.y+' C440,'+cy+' 540,'+ey+' 745,'+ey+'"/>';
+    });
+    h+='<use href="#f-'+FL[r.k]+'" x="20" y="'+(r.y-20)+'" width="60" height="40"/><rect x="20" y="'+(r.y-20)+'" width="60" height="40" fill="none" stroke="#fff" stroke-opacity=".5"/>'
+     +'<text x="94" y="'+(r.y+2)+'">'+r.k+'</text><text class="sub" x="94" y="'+(r.y+26)+'">'+r.m.map(function(m){return LBL[m]}).join(" · ")+'</text></g>';
+  });
+  h+='<circle cx="810" cy="210" r="64" fill="none" stroke="#f2b705" stroke-opacity=".5" stroke-dasharray="4 6" stroke-width="2"/>'
+   +'<use href="#f-ug" x="760" y="177" width="100" height="66"/><rect x="760" y="177" width="100" height="66" fill="none" stroke="#fff" stroke-opacity=".6"/>'
+   +'<text x="810" y="292" text-anchor="middle" style="fill:#f2b705;font:700 32px var(--display)">Uganda</text></svg>';
+  var c=document.getElementById("chart");c.innerHTML=h;
+  Array.prototype.forEach.call(c.querySelectorAll(".rt"),function(g){
+    g.addEventListener("click",function(){cur=g.dataset.o;render();});
+    g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();cur=g.dataset.o;render();}});
+  });
+}
+var cur="China";
+var box=document.getElementById("origins");
+Object.keys(ORIGINS).forEach(function(k){
+  var b=document.createElement("button");
+  b.type="button";b.dataset.k=k;b.innerHTML=flag(FL[k])+k;b.setAttribute("aria-pressed",k===cur);
+  b.addEventListener("click",function(){cur=k;render();});
+  box.appendChild(b);
+});
+buildChart();
+function render(){
+  Array.prototype.forEach.call(box.children,function(b){b.setAttribute("aria-pressed",b.dataset.k===cur);});
+  Array.prototype.forEach.call(document.querySelectorAll(".rt"),function(g){g.classList.toggle("on",g.dataset.o===cur);});
+  document.getElementById("route").innerHTML="<b>"+flag(FL[cur],"flag lg")+cur+" to Uganda"+flag("ug","flag lg")+"</b>We offer:";
+  document.getElementById("modes").innerHTML=ORIGINS[cur].map(function(m){return "<li>"+m+"</li>"}).join("");
+  document.getElementById("quoteLink").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Hello M.A.R Cargo, I want a quote for shipping from "+cur+" to Uganda.");
+}
+render();
+document.getElementById("qf").addEventListener("submit",function(e){
+  e.preventDefault();
+  var msg="Hello M.A.R Cargo, my name is "+document.getElementById("n").value+". I want to ship from "+document.getElementById("o").value+" to Uganda.\n\n"+document.getElementById("d").value;
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank");
+});
+</script>
+</body>
+</html>
